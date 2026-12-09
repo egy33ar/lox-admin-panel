@@ -1,0 +1,175 @@
+<resources>
+    <!-- Base Theme -->
+    <style name="Theme.LoxAdmin" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors -->
+        <item name="colorPrimary">@color/primary_600</item>
+        <item name="colorPrimaryContainer">@color/primary_100</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnPrimaryContainer">@color/primary_900</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/secondary_600</item>
+        <item name="colorSecondaryContainer">@color/secondary_100</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorOnSecondaryContainer">@color/secondary_900</item>
+
+        <!-- Tertiary Colors -->
+        <item name="colorTertiary">@color/tertiary_600</item>
+        <item name="colorTertiaryContainer">@color/tertiary_100</item>
+        <item name="colorOnTertiary">@color/white</item>
+        <item name="colorOnTertiaryContainer">@color/tertiary_900</item>
+
+        <!-- Error Colors -->
+        <item name="colorError">@color/error_600</item>
+        <item name="colorErrorContainer">@color/error_100</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="colorOnErrorContainer">@color/error_900</item>
+
+        <!-- Surface Colors -->
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorSurfaceVariant">@color/surface_variant</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant</item>
+
+        <!-- Outline -->
+        <item name="colorOutline">@color/outline</item>
+        <item name="colorOutlineVariant">@color/outline_variant</item>
+
+        <!-- Background -->
+        <item name="colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/on_background</item>
+
+        <!-- Scrim -->
+        <item name="colorScrim">@color/scrim</item>
+
+        <!-- Shape -->
+        <item name="shapeAppearanceCornerSmall">@style/ShapeAppearance.LoxAdmin.Small</item>
+        <item name="shapeAppearanceCornerMedium">@style/ShapeAppearance.LoxAdmin.Medium</item>
+        <item name="shapeAppearanceCornerLarge">@style/ShapeAppearance.LoxAdmin.Large</item>
+
+        <!-- Typography -->
+        <item name="textAppearanceHeadlineLarge">@style/TextAppearance.LoxAdmin.HeadlineLarge</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.LoxAdmin.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.LoxAdmin.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.LoxAdmin.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.LoxAdmin.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.LoxAdmin.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.LoxAdmin.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.LoxAdmin.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.LoxAdmin.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.LoxAdmin.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.LoxAdmin.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.LoxAdmin.LabelSmall</item>
+
+        <!-- RTL Support -->
+        <item name="android:layoutDirection">rtl</item>
+        <item name="android:textDirection">rtl</item>
+    </style>
+
+    <!-- No Action Bar Theme -->
+    <style name="Theme.LoxAdmin.NoActionBar" parent="Theme.LoxAdmin">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Splash Theme -->
+    <style name="Theme.LoxAdmin.Splash" parent="Theme.LoxAdmin">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- Shape Appearances -->
+    <style name="ShapeAppearance.LoxAdmin.Small" parent="ShapeAppearance.Material3.Small">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">4dp</item>
+    </style>
+
+    <style name="ShapeAppearance.LoxAdmin.Medium" parent="ShapeAppearance.Material3.Medium">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="ShapeAppearance.LoxAdmin.Large" parent="ShapeAppearance.Material3.Large">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+
+    <!-- Text Appearances (Arabic optimized) -->
+    <style name="TextAppearance.LoxAdmin.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:letterSpacing">0.0</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">28sp</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.HeadlineSmall" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">24sp</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">22sp</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontWeight">500</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.TitleSmall" parent="TextAppearance.Material3.TitleSmall">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontWeight">500</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.BodySmall" parent="TextAppearance.Material3.BodySmall">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontWeight">500</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.LabelMedium" parent="TextAppearance.Material3.LabelMedium">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontWeight">500</item>
+    </style>
+
+    <style name="TextAppearance.LoxAdmin.LabelSmall" parent="TextAppearance.Material3.LabelSmall">
+        <item name="fontFamily">@font/arabic_font</item>
+        <item name="android:fontFamily">@font/arabic_font</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:fontWeight">500</item>
+    </style>
+</resources>

@@ -1,0 +1,254 @@
+<resources>
+    <string name="app_name">LOX Admin Panel</string>
+    <string name="app_name_ar">لوحة إدارة LOX</string>
+
+    <!-- General -->
+    <string name="loading">جاري التحميل...</string>
+    <string name="error">حدث خطأ</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="ok">موافق</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="edit">تعديل</string>
+    <string name="add">إضافة</string>
+    <string name="search">بحث</string>
+    <string name="filter">تصفية</string>
+    <string name="refresh">تحديث</string>
+    <string name="settings">الإعدادات</string>
+    <string name="logout">تسجيل الخروج</string>
+    <string name="login">تسجيل الدخول</string>
+    <string name="username">اسم المستخدم</string>
+    <string name="password">كلمة المرور</string>
+    <string name="remember_me">تذكرني</string>
+    <string name="forgot_password">نسيت كلمة المرور؟</string>
+    <string name="change_password">تغيير كلمة المرور</string>
+    <string name="current_password">كلمة المرور الحالية</string>
+    <string name="new_password">كلمة المرور الجديدة</string>
+    <string name="confirm_password">تأكيد كلمة المرور</string>
+    <string name="password_mismatch">كلمات المرور غير متطابقة</string>
+    <string name="password_changed">تم تغيير كلمة المرور بنجاح</string>
+    <string name="session_expired">انتهت الجلسة، يرجى تسجيل الدخول مرة أخرى</string>
+    <string name="network_error">خطأ في الشبكة، تحقق من اتصالك</string>
+    <string name="server_error">خطأ في الخادم</string>
+    <string name="unauthorized">غير مصرح، يرجى تسجيل الدخول</string>
+    <string name="no_data">لا توجد بيانات</string>
+    <string name="pull_to_refresh">اسحب للتحديث</string>
+    <string name="last_updated">آخر تحديث: %s</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">لوحة التحكم</string>
+    <string name="nav_agents">الوكلاء</string>
+    <string name="nav_numbers">الأرقام</string>
+    <string name="nav_sms">الرسائل SMS</string>
+    <string name="nav_smpp">SMPP</string>
+    <string name="nav_firewall">جدار الحماية</string>
+    <string name="nav_reports">التقارير</string>
+    <string name="nav_payouts">المدفوعات</string>
+    <string name="nav_users">المستخدمون</string>
+    <string name="nav_settings">الإعدادات</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">لوحة التحكم</string>
+    <string name="dashboard_welcome">مرحباً، %s</string>
+    <string name="total_agents">إجمالي الوكلاء</string>
+    <string name="total_numbers">إجمالي الأرقام</string>
+    <string name="total_sms_today">رسائل اليوم</string>
+    <string name="total_balance">الرصيد الكلي</string>
+    <string name="active_sessions">الجلسات النشطة</string>
+    <string name="sms_stats">إحصائيات الرسائل</string>
+    <string name="recent_activity">النشاط الأخير</string>
+    <string name="quick_actions">إجراءات سريعة</string>
+    <string name="view_all">عرض الكل</string>
+
+    <!-- Agents -->
+    <string name="agents_title">الوكلاء</string>
+    <string name="agent_details">تفاصيل الوكيل</string>
+    <string name="agent_name">اسم الوكيل</string>
+    <string name="agent_email">البريد الإلكتروني</string>
+    <string name="agent_phone">رقم الهاتف</string>
+    <string name="agent_status">الحالة</string>
+    <string name="agent_balance">الرصيد</string>
+    <string name="agent_credit_limit">حد الائتمان</string>
+    <string name="agent_created_at">تاريخ الإنشاء</string>
+    <string name="agent_last_login">آخر دخول</string>
+    <string name="add_agent">إضافة وكيل</string>
+    <string name="edit_agent">تعديل الوكيل</string>
+    <string name="delete_agent">حذف الوكيل</string>
+    <string name="agent_balances">أرصدة الوكلاء</string>
+    <string name="balance_history">تاريخ الرصيد</string>
+    <string name="top_up">شحن الرصيد</string>
+    <string name="deduct">خصم</string>
+
+    <!-- Numbers -->
+    <string name="numbers_title">إدارة الأرقام</string>
+    <string name="numbers_list">قائمة الأرقام</string>
+    <string name="number_details">تفاصيل الرقم</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="country">الدولة</string>
+    <string name="operator">المشغل</string>
+    <string name="number_type">نوع الرقم</string>
+    <string name="number_status">حالة الرقم</string>
+    <string name="assigned_to">مُعين لـ</string>
+    <string name="allocation_date">تاريخ التخصيص</string>
+    <string name="expiry_date">تاريخ الانتهاء</string>
+    <string name="monthly_rate">السعر الشهري</string>
+    <string name="setup_fee">رسوم الإعداد</string>
+    <string name="add_number">إضافة رقم</string>
+    <string name="bulk_allocate">تخصيص جماعي</string>
+    <string name="bulk_assign">تعيين جماعي</string>
+    <string name="bulk_delete">حذف جماعي</string>
+    <string name="bulk_unassign">إلغاء تعيين جماعي</string>
+    <string name="import_range">استيراد نطاق</string>
+    <string name="export_numbers">تصدير الأرقام</string>
+    <string name="blacklist">القائمة السوداء</string>
+    <string name="add_to_blacklist">إضافة للقائمة السوداء</string>
+    <string name="remove_from_blacklist">إزالة من القائمة السوداء</string>
+    <string name="sms_ranges">نطاقات SMS</string>
+    <string name="rate_card">بطاقة الأسعار</string>
+    <string name="allocation_history">تاريخ التخصيص</string>
+
+    <!-- SMS -->
+    <string name="sms_title">الرسائل SMS</string>
+    <string name="inbound_sms">الرسائل الواردة</string>
+    <string name="sms_logs">سجل الرسائل</string>
+    <string name="sms_stats">إحصائيات الرسائل</string>
+    <string name="test_numbers">أرقام الاختبار</string>
+    <string name="sender">المرسل</string>
+    <string name="recipient">المستقبل</string>
+    <string name="message_content">محتوى الرسالة</string>
+    <string name="message_status">حالة الرسالة</string>
+    <string name="sent_at">وقت الإرسال</string>
+    <string name="received_at">وقت الاستلام</string>
+    <string name="delivery_status">حالة التسليم</string>
+    <string name="delivered">تم التسليم</string>
+    <string name="pending">قيد الانتظار</string>
+    <string name="failed">فشل</string>
+    <string name="daily_stats">إحصائيات يومية</string>
+    <string name="test_sms">إرسال SMS تجريبي</string>
+    <string name="add_test_number">إضافة رقم اختبار</string>
+    <string name="bulk_test_numbers">أرقام اختبار جماعية</string>
+
+    <!-- SMPP -->
+    <string name="smpp_title">SMPP</string>
+    <string name="smpp_accounts">حسابات SMPP</string>
+    <string name="smpp_sessions">جلسات SMPP</string>
+    <string name="smpp_throughput">إنتاجية SMPP</string>
+    <string name="smpp_dlr">تقارير التسليم (DLR)</string>
+    <string name="smpp_connection_logs">سجلات الاتصال</string>
+    <string name="smpp_server_info">معلومات الخادم</string>
+    <string name="account_name">اسم الحساب</string>
+    <string name="system_id">System ID</string>
+    <string name="host">المضيف</string>
+    <string name="port">المنفذ</string>
+    <string name="bind_type">نوع الربط</string>
+    <string name="transceiver">Transceiver</string>
+    <string name="transmitter">Transmitter</string>
+    <string name="receiver">Receiver</string>
+    <string name="connected">متصل</string>
+    <string name="disconnected">غير متصل</string>
+    <string name="throughput_in">الإدخال</string>
+    <string name="throughput_out">الإخراج</string>
+
+    <!-- Firewall -->
+    <string name="firewall_title">جدار الحماية</string>
+    <string name="blocked_ips">العناوين المحظورة</string>
+    <string name="firewall_events">أحداث جدار الحماية</string>
+    <string name="firewall_stats">إحصائيات الحماية</string>
+    <string name="block_ip">حظر عنوان IP</string>
+    <string name="unblock_ip">إلغاء الحظر</string>
+    <string name="ip_address">عنوان IP</string>
+    <string name="block_reason">سبب الحظر</string>
+    <string name="blocked_at">تم الحظر في</string>
+    <string name="event_type">نوع الحدث</string>
+    <string name="severity">الخطورة</string>
+
+    <!-- Reports -->
+    <string name="reports_title">التقارير</string>
+    <string name="business_report">تقرير الأعمال</string>
+    <string name="date_from">من تاريخ</string>
+    <string name="date_to">إلى تاريخ</string>
+    <string name="generate_report">إنشاء تقرير</string>
+    <string name="export_pdf">تصدير PDF</string>
+    <string name="export_excel">تصدير Excel</string>
+    <string name="revenue">الإيرادات</string>
+    <string name="costs">التكاليف</string>
+    <string name="profit">الربح</string>
+    <string name="margin">الهامش</string>
+
+    <!-- Payouts -->
+    <string name="payouts_title">المدفوعات</string>
+    <string name="payout_rates">أسعار الدفع</string>
+    <string name="payout_requests">طلبات الدفع</string>
+    <string name="create_payout_request">إنشاء طلب دفع</string>
+    <string name="approve_request">الموافقة</string>
+    <string name="reject_request">رفض</string>
+    <string name="request_amount">المبلغ</string>
+    <string name="request_status">حالة الطلب</string>
+    <string name="pending_approval">بانتظار الموافقة</string>
+    <string name="approved">موافق عليه</string>
+    <string name="rejected">مرفوض</string>
+    <string name="paid">مدفوع</string>
+
+    <!-- Users -->
+    <string name="users_title">المستخدمون</string>
+    <string name="clients_title">العملاء</string>
+    <string name="registration_requests">طلبات التسجيل</string>
+    <string name="user_role">الدور</string>
+    <string name="admin">مدير</string>
+    <string name="agent">وكيل</string>
+    <string name="client">عميل</string>
+    <string name="viewer">مشاهد</string>
+    <string name="approve_registration">الموافقة على التسجيل</string>
+    <string name="reject_registration">رفض التسجيل</string>
+
+    <!-- Settings -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="general_settings">إعدادات عامة</string>
+    <string name="api_settings">إعدادات API</string>
+    <string name="notification_settings">إشعارات</string>
+    <string name="appearance">المظهر</string>
+    <string name="language">اللغة</string>
+    <string name="theme">السمة</string>
+    <string name="light">فاتح</string>
+    <string name="dark">داكن</string>
+    <string name="system_default">افتراضي النظام</string>
+    <string name="sync_interval">فترة المزامنة</string>
+    <string name="auto_sync">مزامنة تلقائية</string>
+    <string name="announcements">الإعلانات</string>
+    <string name="audit_logs">سجلات التدقيق</string>
+    <string name="backup_restore">نسخ احتياطي واستعادة</string>
+    <string name="export_backup">تصدير نسخة احتياطية</string>
+    <string name="restore_backup">استعادة نسخة احتياطية</string>
+
+    <!-- Status Labels -->
+    <string name="status_active">نشط</string>
+    <string name="status_inactive">غير نشط</string>
+    <string name="status_pending">معلق</string>
+    <string name="status_suspended">معلق</string>
+    <string name="status_expired">منتهي الصلاحية</string>
+    <string name="status_available">متاح</string>
+    <string name="status_assigned">مُعين</string>
+    <string name="status_reserved">محجوز</string>
+    <string name="status_blacklisted">في القائمة السوداء</string>
+
+    <!-- Empty States -->
+    <string name="no_agents">لا يوجد وكلاء</string>
+    <string name="no_numbers">لا توجد أرقام</string>
+    <string name="no_sms">لا توجد رسائل</string>
+    <string name="no_data_available">لا توجد بيانات متاحة</string>
+    <string name="tap_to_add">اضغط للإضافة</string>
+
+    <!-- Dialogs -->
+    <string name="confirm_delete">تأكيد الحذف</string>
+    <string name="delete_message">هل أنت متأكد من الحذف؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="yes_delete">نعم، احذف</string>
+    <string name="action_completed">تم الإجراء بنجاح</string>
+    <string name="action_failed">فشل الإجراء</string>
+
+    <!-- Permissions -->
+    <string name="permission_notification_title">الإشعارات مطلوبة</string>
+    <string name="permission_notification_message">لاستقبال تنبيهات المزامنة، يرجى تفعيل الإشعارات</string>
+    <string name="permission_battery_title">تحسين البطارية</string>
+    <string name="permission_battery_message">للسماح بالمزامنة في الخلفية، يرجى تعطيل تحسين البطارية للتطبيق</string>
+</resources>

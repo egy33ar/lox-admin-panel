@@ -1,0 +1,58 @@
+<resources>
+    <style name="Theme.LoxAdmin" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Primary Colors (Dark) -->
+        <item name="colorPrimary">@color/primary_400</item>
+        <item name="colorPrimaryContainer">@color/primary_800</item>
+        <item name="colorOnPrimary">@color/primary_950</item>
+        <item name="colorOnPrimaryContainer">@color/primary_50</item>
+
+        <!-- Secondary Colors -->
+        <item name="colorSecondary">@color/secondary_400</item>
+        <item name="colorSecondaryContainer">@color/secondary_800</item>
+        <item name="colorOnSecondary">@color/secondary_950</item>
+        <item name="colorOnSecondaryContainer">@color/secondary_50</item>
+
+        <!-- Tertiary Colors -->
+        <item name="colorTertiary">@color/tertiary_400</item>
+        <item name="colorTertiaryContainer">@color/tertiary_800</item>
+        <item name="colorOnTertiary">@color/tertiary_950</item>
+        <item name="colorOnTertiaryContainer">@color/tertiary_50</item>
+
+        <!-- Error Colors -->
+        <item name="colorError">@color/error_400</item>
+        <item name="colorErrorContainer">@color/error_800</item>
+        <item name="colorOnError">@color/error_950</item>
+        <item name="colorOnErrorContainer">@color/error_50</item>
+
+        <!-- Surface Colors -->
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorSurfaceVariant">@color/surface_variant_dark</item>
+        <item name="colorOnSurface">@color/on_surface_dark</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_dark</item>
+
+        <!-- Outline -->
+        <item name="colorOutline">@color/outline_dark</item>
+        <item name="colorOutlineVariant">@color/outline_variant_dark</item>
+
+        <!-- Background -->
+        <item name="colorBackground">@color/background_dark</item>
+        <item name="colorOnBackground">@color/on_background_dark</item>
+
+        <!-- Scrim -->
+        <item name="colorScrim">@color/scrim_dark</item>
+
+        <!-- RTL Support -->
+        <item name="android:layoutDirection">rtl</item>
+        <item name="android:textDirection">rtl</item>
+    </style>
+
+    <style name="Theme.LoxAdmin.NoActionBar" parent="Theme.LoxAdmin">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.LoxAdmin.Splash" parent="Theme.LoxAdmin">
+        <item name="android:windowBackground">@drawable/splash_background_dark</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="sharedpref" path="prefs.xml" />
+        <exclude domain="sharedpref" path="datastore_preferences.xml" />
+        <exclude domain="database" path="lox_admin.db" />
+        <exclude domain="database" path="lox_admin.db-journal" />
+        <exclude domain="database" path="lox_admin.db-shm" />
+        <exclude domain="database" path="lox_admin.db-wal" />
+        <exclude domain="file" path="cache" />
+        <exclude domain="file" path="coil" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="prefs.xml" />
+        <include domain="database" path="lox_admin.db" />
+    </device-transfer>
+</data-extraction-rules>

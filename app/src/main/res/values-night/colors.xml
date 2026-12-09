@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary (Dark) -->
+    <color name="primary_50">#E8F0FE</color>
+    <color name="primary_100">#D1E3FC</color>
+    <color name="primary_200">#A3C7FA</color>
+    <color name="primary_300">#6AA4F7</color>
+    <color name="primary_400">#3D84F4</color>
+    <color name="primary_500">#1E6BE8</color>
+    <color name="primary_600">#1758C7</color>
+    <color name="primary_700">#1346A1</color>
+    <color name="primary_800">#10367D</color>
+    <color name="primary_900">#0D2A5F</color>
+    <color name="primary_950">#08183A</color>
+
+    <!-- Neutral / Surface (Dark) -->
+    <color name="surface">#1D1B20</color>
+    <color name="surface_variant">#49454F</color>
+    <color name="surface_bright">#3E3C42</color>
+    <color name="surface_dim">#141318</color>
+    <color name="surface_container_low">#242329</color>
+    <color name="surface_container">#28272D</color>
+    <color name="surface_container_high">#2E2D33</color>
+    <color name="surface_container_highest">#36353B</color>
+
+    <color name="on_surface">#E6E1E5</color>
+    <color name="on_surface_variant">#CAC4D0</color>
+
+    <color name="background">#141318</color>
+    <color name="on_background">#E6E1E5</color>
+
+    <color name="outline">#938F99</color>
+    <color name="outline_variant">#49454F</color>
+
+    <color name="scrim">#000000</color>
+
+    <!-- Semantic Aliases (Dark) -->
+    <color name="primary">@color/primary_400</color>
+    <color name="primary_container">@color/primary_800</color>
+    <color name="on_primary">@color/primary_950</color>
+    <color name="on_primary_container">@color/primary_50</color>
+
+    <color name="secondary">@color/secondary_400</color>
+    <color name="secondary_container">@color/secondary_800</color>
+    <color name="on_secondary">@color/secondary_950</color>
+    <color name="on_secondary_container">@color/secondary_50</color>
+
+    <color name="tertiary">@color/tertiary_400</color>
+    <color name="tertiary_container">@color/tertiary_800</color>
+    <color name="on_tertiary">@color/tertiary_950</color>
+    <color name="on_tertiary_container">@color/tertiary_50</color>
+
+    <color name="error">@color/error_400</color>
+    <color name="error_container">@color/error_800</color>
+    <color name="on_error">@color/error_950</color>
+    <color name="on_error_container">@color/error_50</color>
+
+    <color name="surface_container">@color/surface_container</color>
+
+    <!-- Divider -->
+    <color name="divider">@color/divider_dark</color>
+</resources>

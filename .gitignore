@@ -1,0 +1,52 @@
+# Gradle
+.gradle/
+build/
+*/build/
+*/build/
+!src/main/**/build/
+
+# Local configuration
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cache
+.caches/
+*.cache
+
+# Kotlin
+*.klib
+
+# Coverage
+*.ec
+coverage/
+
+# Release outputs
+*.apk
+*.aab
+*.ap_
+
+# Test
+test-results/
+
+# KSP
+build/generated/ksp/
+
+# Room schemas
+schemas/
